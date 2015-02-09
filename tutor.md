@@ -10,3 +10,4 @@ These are my shared Evernote notes which are clipped from various web pages.
 * [Xcode 和Interface Builder](https://www.evernote.com/l/AI_EGH1N1yxEbISC5d60R09lIwnRtlaZako)
 * [Model-View-ViewModel for iOS](https://www.evernote.com/l/AI-DgIevMQVCTrksxirR8Nmuztwj1J1gpbE)
 * [MVVM 介绍](https://www.evernote.com/l/AI82Ipus8ENIZ42ShqnkpALid_o6efrjXOU)
+* [Swift Tutorial Part 3: Tuples, Protocols, and Table Views](https://www.evernote.com/l/AI8T2VaTmupHZZO3DhMa34vKoQRFxoikDxU) // this is much helpful !
